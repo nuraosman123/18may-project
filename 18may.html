@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Somaliland 18 May Celebration</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background: linear-gradient(
+        to bottom,
+        #00843D 0%,
+        #00843D 33%,
+        #ffffff 33%,
+        #ffffff 66%,
+        #D21034 66%,
+        #D21034 100%
+      );
+      min-height:100vh;
+      color:#111;
+    }
+
+    .overlay{
+      background: rgba(255,255,255,0.15);
+      min-height:100vh;
+      padding-bottom:40px;
+    }
+
+    header{
+      text-align:center;
+      padding:50px 20px;
+      color:white;
+    }
+
+    header h1{
+      font-size:60px;
+      margin-bottom:15px;
+      text-shadow:2px 2px 5px rgba(0,0,0,0.4);
+    }
+
+    header p{
+      font-size:24px;
+      font-weight:bold;
+    }
+
+    .container{
+      width:90%;
+      max-width:1200px;
+      margin:auto;
+    }
+
+    /* IMAGE SECTION */
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+      gap:20px;
+      margin-top:20px;
+      margin-bottom:40px;
+    }
+
+    .gallery img{
+      width:100%;
+      height:250px;
+      object-fit:cover;
+      border-radius:15px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.3);
+      transition:0.4s;
+    }
+
+    .gallery img:hover{
+      transform:scale(1.05);
+    }
+
+    .hero{
+      background: rgba(255,255,255,0.92);
+      padding:40px;
+      border-radius:20px;
+      box-shadow:0 5px 20px rgba(0,0,0,0.3);
+    }
+
+    .hero h2{
+      text-align:center;
+      color:#00843D;
+      margin-bottom:25px;
+      font-size:42px;
+    }
+
+    .hero p{
+      font-size:20px;
+      line-height:1.9;
+      margin-bottom:20px;
+      text-align:justify;
+    }
+
+    .flag{
+      width:350px;
+      margin:40px auto;
+      border:4px solid black;
+      box-shadow:0 0 20px rgba(0,0,0,0.4);
+    }
+
+    .green{
+      background:#00843D;
+      height:90px;
+    }
+
+    .white{
+      background:white;
+      height:90px;
+      position:relative;
+    }
+
+    .red{
+      background:#D21034;
+      height:90px;
+    }
+
+    .star{
+      position:absolute;
+      top:50%;
+      left:50%;
+      transform:translate(-50%, -50%);
+      font-size:50px;
+      color:black;
+    }
+
+    .cards{
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:25px;
+      margin-top:40px;
+    }
+
+    .card{
+      background:white;
+      width:300px;
+      padding:30px;
+      border-radius:15px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.2);
+      transition:0.4s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+
+    .card h3{
+      color:#D21034;
+      margin-bottom:15px;
+      font-size:28px;
+    }
+
+    .card p{
+      line-height:1.7;
+      font-size:17px;
+    }
+
+    footer{
+      text-align:center;
+      color:white;
+      padding:30px 20px;
+      margin-top:50px;
+      font-size:18px;
+      font-weight:bold;
+    }
+
+    @media(max-width:768px){
+
+      header h1{
+        font-size:40px;
+      }
+
+      .hero{
+        padding:25px;
+      }
+
+      .hero h2{
+        font-size:30px;
+      }
+
+      .hero p{
+        font-size:18px;
+      }
+
+      .flag{
+        width:100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+  <header>
+    <h1>18 May Celebration</h1>
+    <p>Happy Somaliland National Day</p>
+  </header>
+
+  <div class="container">
+
+    <!-- PICTURES BEFORE PARAGRAPHS -->
+    <section class="gallery">
+
+      <img src="SOM.png"
+           alt="Somaliland Flag">
+
+      <img src="logo.png"
+           alt="Somaliland National Emblem">
+
+      <img src="SOMA.jpg"
+           alt="People Celebrating">
+
+      <img src="mmap.webp"
+           alt="National Day Festival">
+
+    </section>
+
+    <section class="hero">
+
+      <h2>Long Live Somaliland</h2>
+
+      <p>
+        Every year on 18 May, the people of Somaliland proudly celebrate
+        their Independence Day with happiness, unity, and national pride.
+        Streets are decorated with Somaliland flags, and citizens gather
+        together to honor the history, sacrifices, and achievements of
+        the nation.
+      </p>
+
+      <p>
+        The celebration is filled with traditional dances, cultural songs,
+        poetry, military parades, and public events across different cities.
+        Families, students, and communities wear the colors of the Somaliland
+        flag to show their love and support for their country.
+      </p>
+
+      <p>
+        Somaliland has become known for peace, democracy, stability, and
+        development in the Horn of Africa. The 18 May celebration reminds
+        citizens of the importance of unity, hard work, and protecting the
+        future of the nation for the next generation.
+      </p>
+
+      <p>
+        On this special day, people remember the heroes who sacrificed
+        their lives for freedom and independence. It is a moment to reflect
+        on the country's journey and celebrate the strength and resilience
+        of Somaliland people around the world.
+      </p>
+
+      <div class="flag">
+
+        <div class="green"></div>
+
+        <div class="white">
+          <div class="star">★</div>
+        </div>
+
+        <div class="red"></div>
+
+      </div>
+
+    </section>
+
+    <section class="cards">
+
+      <div class="card">
+        <h3>Peace</h3>
+
+        <p>
+          Somaliland is recognized for maintaining peace and security
+          through cooperation, dialogue, and community unity.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Unity</h3>
+
+        <p>
+          18 May brings Somaliland people together to celebrate culture,
+          identity, and national solidarity.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Development</h3>
+
+        <p>
+          Citizens celebrate progress in education, business, technology,
+          and infrastructure across the nation.
+        </p>
+      </div>
+
+    </section>
+
+  </div>
+
+  <footer>
+    © 2026 Somaliland 18 May Celebration | Proudly Somaliland
+  </footer>
+
+</div>
+
+</body>
+</html>
